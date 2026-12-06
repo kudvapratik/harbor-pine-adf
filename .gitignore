@@ -1,0 +1,18 @@
+@"
+# compiled Bicep output
+*.json.bak
+infra/**/*.json
+# local env / secrets
+.env
+*.local.*
+# editor and OS
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+# generated data (the generator output stays out of git)
+data/
+# python
+__pycache__/
+.venv/
+"@ | Set-Content .gitignore
